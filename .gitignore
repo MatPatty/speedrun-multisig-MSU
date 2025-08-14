@@ -23,4 +23,7 @@ node_modules
 dist
 .vercel
 
+submission.ps1
+/submission.ps1
+
 /packages/cargo-stylus/multi-sig/.env
